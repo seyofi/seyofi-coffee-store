@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Our coffee | Najr">قهوتنا | نَجْر</title>
+<meta name="description" content="تفاصيل القهوة: النكهة والتحميص وطريقة التحضير.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="module" src="product.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#content" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<main id="content">
+<section class="showcase product" aria-labelledby="p-title">
+  <div class="stage">
+    <figure id="bag-frame"><img id="bag-photo" width="895" height="1120" alt=""></figure>
+    <div class="views" id="views" role="group" aria-label="الصور" data-en-label="Photos"></div>
+  </div>
+  <div class="detail">
+    <a class="crumb" href="shop.html" data-en="All coffee">كل القهوة</a>
+    <h1 id="p-title"></h1>
+    <div id="p-notes"></div>
+    <p class="roast" id="p-roast"></p>
+    <p id="p-about"></p>
+    <div class="meters" id="p-meters"></div>
+    <fieldset><legend data-en="Size">الحجم</legend><div class="chips" id="p-size"></div></fieldset>
+    <fieldset><legend data-en="Grind">الطحن</legend><div class="chips" id="p-grind"></div></fieldset>
+    <div class="buy">
+      <output id="p-price"></output>
+      <div class="qty"><button type="button" id="less" aria-label="أنقص" data-en-label="Less">−</button><output id="p-qty">1</output><button type="button" id="more" aria-label="زد" data-en-label="More">+</button></div>
+      <button type="button" class="btn" id="p-add" data-en="Add to cart">أضف للسلة</button>
+    </div>
+    <a class="credit" id="p-sub" data-en="Or subscribe and get it on schedule">أو اشترك لتصلك في موعدها</a>
+  </div>
+</section>
+<section class="sheet">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <h2 data-en="The bean at this roast">حبّة هذا التحميص</h2>
+        <p id="p-bean"></p>
+        <div class="beans" id="p-beans" aria-hidden="true"></div>
+      </div>
+      <div class="card">
+        <h2 id="p-brew-name"></h2>
+        <p id="p-ratio"></p>
+        <a class="btn dark" id="p-guide" data-en="Steps and timer">خطوات التحضير والمؤقّت</a>
+      </div>
+    </div>
+    <div class="related">
+      <h2 data-en="Also on the shelf">وعلى الرف أيضًا</h2>
+      <ul class="products" id="related"></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

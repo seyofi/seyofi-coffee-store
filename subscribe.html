@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Subscription | Najr">الاشتراك | نَجْر</title>
+<meta name="description" content="اشتراك قهوة تجريبي: اختر البن والحجم والطحن والموعد.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="module" src="subscribe.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#content" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<main id="content">
+<header class="banner">
+  <img src="img/finjan.webp" width="864" height="1152" alt="" style="object-position: 50% 62%">
+  <h1 data-en="Never reach an empty bag">لا تنتظر حتى يفرغ الكيس</h1>
+  <p data-en="Choose your coffee and rhythm, and change it any time. This is a demo: nothing is registered.">اختر قهوتك وموعدها، وغيّرها متى شئت. هذا اشتراك تجريبي لا يُسجَّل فيه شيء.</p>
+</header>
+<section class="sheet">
+  <div class="wrap columns">
+    <form class="steps-form" id="sub-form">
+      <fieldset><legend data-en="The coffee">القهوة</legend><div class="picker" id="s-coffee"></div></fieldset>
+      <fieldset><legend data-en="Size">الحجم</legend><div class="chips" id="s-size"></div></fieldset>
+      <fieldset><legend data-en="Grind">الطحن</legend><div class="chips" id="s-grind"></div></fieldset>
+      <fieldset><legend data-en="How often?">كل كم؟</legend><div class="chips" id="s-every"></div></fieldset>
+    </form>
+    <aside class="card summary-card" aria-live="polite">
+      <img id="s-bag" width="895" height="1120" alt="">
+      <div class="rows" id="s-rows"></div>
+      <p class="note" data-en="Sample dates for the next deliveries">مواعيد توضيحية للتوصيلات القادمة</p>
+      <ul class="dates" id="s-dates"></ul>
+      <button type="submit" class="btn dark" form="sub-form" data-en="Start subscription (demo)">ابدأ الاشتراك (تجريبي)</button>
+    </aside>
+  </div>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

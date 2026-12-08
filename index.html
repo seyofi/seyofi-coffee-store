@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Najr | Coffee roasters">نَجْر | محمصة قهوة</title>
+<meta name="description" content="متجر قهوة تجريبي: من رنّة النجر إلى التحميص والدلّة والفنجال، ثم البن المختص والقهوة السعودية باشتراك تجريبي.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="img/hero.webp">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#shelf" data-en="Skip to the coffee">انتقل إلى القهوة</a>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="pin">
+    <div class="scene" id="s-najr">
+      <img id="mortar" src="img/hero.webp" width="1376" height="768" alt="نَجْر نحاسي منقوش بيده فوق خشب داكن، وحوله هيل وزعفران وحبوب بن" data-en-alt="An engraved brass coffee mortar and pestle on dark wood with cardamom, saffron and beans">
+      <canvas id="rings" aria-hidden="true"></canvas>
+      <p class="giant" aria-hidden="true" data-en="NAJR">نَجْر</p>
+      <div class="intro">
+        <h1 data-en="Come for coffee">حيّاك على القهوة</h1>
+        <p data-en="The ring of the mortar was the invitation. Specialty beans and Saudi coffee, roasted in small batches.">كانت رنّة النجر دعوة. بن مختص وقهوة سعودية نحمّصها على دفعات صغيرة.</p>
+        <div class="actions">
+          <button type="button" class="btn" id="strike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 8.5c1 .9 1.6 2.1 1.6 3.5s-.6 2.600-1.600 3.500M18.600 6c1.700 1.500 2.700 3.600 2.700 6s-1 4.500-2.700 6"/></svg><span data-en="Strike the mortar">دقّ النجر</span></button>
+          <a class="btn ghost" href="#shelf" data-en="Shop the beans">تسوّق البن</a>
+        </div>
+      </div>
+      <p class="scroll-cue" aria-hidden="true" data-en="Scroll to roast">مرّر لتحمّص</p>
+    </div>
+
+    <div class="scene" id="s-roast">
+      <img id="drum" src="img/roast.webp" alt="" width="1344" height="756">
+      <canvas id="beans" aria-hidden="true"></canvas>
+      <ol class="stages">
+        <li><h2 data-en="It starts green">تبدأ خضراء</h2><p data-en="Untouched by fire: dense, moist and grassy.">حبّة لم تمسّها النار: كثيفة ورطبة ورائحتها كالعشب.</p></li>
+        <li><h2 data-en="Blond, for the dallah">أشقر للدلّة</h2><p data-en="A light roast keeps Saudi coffee bright and leaves room for cardamom.">تحميص فاتح يُبقي القهوة السعودية خفيفة ويترك المكان للهيل.</p></li>
+        <li><h2 data-en="Medium, for filter">وسط للترشيح</h2><p data-en="Fruit and sweetness come forward, the body stays light.">تظهر الفاكهة والحلاوة، ويبقى القوام خفيفًا.</p></li>
+        <li><h2 data-en="Dark, for espresso">غامق للإسبريسو</h2><p data-en="Oils rise to the surface: a heavy cup with a chocolate edge.">تطفو الزيوت على السطح: فنجان ثقيل بطعم الشوكولاتة.</p></li>
+      </ol>
+      <div class="gauge" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="18"/></svg></div>
+    </div>
+    <div id="halo" aria-hidden="true"></div>
+
+    <div class="scene photo" id="s-dallah">
+      <img class="back" src="img/dallah.webp" width="1344" height="756" alt="دلّة ذهبية منقوشة وفنجال سعودي على صخرة، وحولهما هيل وزعفران" data-en-alt="An engraved golden dallah and a Saudi cup on a stone slab with cardamom and saffron">
+      <div class="say">
+        <h2 data-en="Then the dallah">ثم الدلّة</h2>
+        <p data-en="A blond roast over a gentle flame, then cardamom and a little saffron, and a moment to settle.">بن أشقر على نار هادئة، ثم الهيل وشيء من الزعفران، ولحظة حتى تركد.</p>
+      </div>
+    </div>
+
+    <div class="scene photo" id="s-pour">
+      <img class="back" src="img/pour.webp" width="895" height="1120" alt="">
+      <figure><img src="img/pour.webp" width="895" height="1120" alt="رجل بثوب أبيض يصب القهوة من الدلّة في الفنجال أمام النار" data-en-alt="A man in a white thobe pours coffee from a dallah into a cup beside a fire"></figure>
+      <div class="say">
+        <h2 data-en="And the first cup">وصبّة الفنجال</h2>
+        <p data-en="The dallah in the left hand, the cup offered with the right, and never filled to the top.">الدلّة باليسار، والفنجال يُقدَّم باليمين، ولا يُملأ إلى آخره.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shelf" id="shelf" aria-labelledby="shelf-title">
+  <div class="head">
+    <h2 id="shelf-title" data-en="On the shelf now">على الرف الآن</h2>
+    <p data-en="The rings show the roast: the more filled, the darker. Prices are samples.">الحلقات تدل على درجة التحميص: كلما امتلأت كان أغمق. الأسعار توضيحية.</p>
+  </div>
+  <div class="chips" id="filters" role="group" aria-label="طريقة التحضير" data-en-label="Brew method"></div>
+  <ul class="products" id="products"></ul>
+  <p class="more"><a class="btn dark" href="shop.html" data-en="All coffee">كل القهوة</a></p>
+</section>
+
+<section class="showcase" id="detail" aria-labelledby="detail-title">
+  <div class="stage"><figure id="bag-frame"><img id="bag-photo" width="895" height="1120" alt=""></figure></div>
+  <div class="detail">
+    <h2 id="detail-title"></h2>
+    <p class="notes" id="d-notes"></p>
+    <p id="d-roast" class="roast"></p>
+    <p id="d-brew"></p>
+    <fieldset><legend data-en="Size">الحجم</legend><div class="chips" id="d-size"></div></fieldset>
+    <fieldset><legend data-en="Grind">الطحن</legend><div class="chips" id="d-grind"></div></fieldset>
+    <div class="buy"><output id="d-price"></output><button type="button" class="btn" id="d-add" data-en="Add to cart">أضف للسلة</button></div>
+    <p><a class="credit" id="d-link" data-en="Everything about this coffee">كل ما عن هذه القهوة</a></p>
+  </div>
+</section>
+
+<section class="sub" id="sub" aria-labelledby="sub-title">
+  <figure class="cups"><img src="img/finjan.webp" width="864" height="1152" loading="lazy" alt="ثلاثة فناجيل سعودية متراكبة وخلفها مبخرة يتصاعد منها دخان العود" data-en-alt="Three stacked Saudi coffee cups with an incense burner smoking behind them"></figure>
+  <div class="sub-copy">
+    <h2 id="sub-title" data-en="Never reach an empty bag">لا تنتظر حتى يفرغ الكيس</h2>
+    <p data-en="A fresh roast on your schedule. Pause or change any time.">دفعة محمّصة حديثًا في موعدك. توقف أو غيّر متى شئت.</p>
+  </div>
+  <form class="plan" id="plan">
+    <fieldset><legend data-en="How do you brew?">كيف تحضّرها؟</legend><div class="chips" id="p-brew"></div></fieldset>
+    <fieldset><legend data-en="How often?">كل كم؟</legend><div class="chips" id="p-every"></div></fieldset>
+    <p class="summary" id="p-sum" role="status"></p>
+    <button class="btn dark" data-en="Start subscription (demo)">ابدأ الاشتراك (تجريبي)</button>
+    <a href="subscribe.html" data-en="Choose the coffee, size and grind">اختر القهوة والحجم والطحن</a>
+  </form>
+</section>
+
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

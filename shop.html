@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="All coffee | Najr">كل القهوة | نَجْر</title>
+<meta name="description" content="رف البن المختص والقهوة السعودية في متجر نَجْر التجريبي.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="module" src="shop.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#content" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<main id="content">
+<header class="banner">
+  <img src="img/dallah.webp" width="1344" height="756" alt="" style="object-position: 30% 60%">
+  <h1 data-en="All the coffee">كل القهوة</h1>
+  <p data-en="From the blond dallah roast to the dark espresso blend. Prices are samples.">من بن الدلّة الأشقر إلى خلطة الإسبريسو الغامقة. الأسعار توضيحية.</p>
+</header>
+<section class="sheet" aria-label="الرف" data-en-label="The shelf">
+  <div class="wrap">
+    <div class="toolbar">
+      <fieldset><legend data-en="Brew method">طريقة التحضير</legend><div class="chips" id="f-brew"></div></fieldset>
+      <fieldset><legend data-en="Roast">التحميص</legend><div class="chips" id="f-roast"></div></fieldset>
+      <label><span data-en="Sort">الترتيب</span><select id="sort"></select></label>
+    </div>
+    <p class="count" id="count" role="status"></p>
+    <ul class="products" id="products"></ul>
+    <div class="empty" id="empty" hidden>
+      <p data-en="No coffee matches this choice.">لا توجد قهوة بهذا الاختيار.</p>
+      <button type="button" class="btn dark" id="reset" data-en="Show all coffee">اعرض كل القهوة</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

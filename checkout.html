@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Checkout | Najr">إتمام الطلب | نَجْر</title>
+<meta name="description" content="خطوة إتمام الطلب في متجر تجريبي: لا بيع ولا دفع حقيقي.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="module" src="checkout.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#content" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<main id="content">
+<header class="banner low">
+  <h1 data-en="Checkout">إتمام الطلب</h1>
+  <p data-en="A walkthrough only: we ask for no details and no card, and no order is created.">نموذج لعرض الرحلة فقط: لا نطلب بياناتك ولا بطاقتك، ولا يُنشأ أي طلب.</p>
+</header>
+<section class="sheet">
+  <div class="wrap">
+    <div class="empty" id="c-empty" hidden>
+      <p id="c-message" role="status"></p>
+      <a class="btn dark" href="shop.html" data-en="Browse the coffee">إلى القهوة</a>
+    </div>
+    <div class="columns" id="c-full">
+      <div class="steps-form">
+        <div><h2 data-en="Your cart">سلتك</h2><ul class="lines" id="c-lines"></ul></div>
+        <fieldset><legend data-en="Delivery">الاستلام</legend><div class="chips" id="c-way"></div></fieldset>
+        <fieldset><legend data-en="Payment (for show only)">الدفع (للعرض فقط)</legend><div class="chips" id="c-pay"></div></fieldset>
+      </div>
+      <aside class="card summary-card">
+        <div class="rows" id="c-rows"></div>
+        <p class="note" id="c-free"></p>
+        <button type="button" class="btn dark" id="c-confirm" data-en="Place order (demo)">أكّد الطلب (تجريبي)</button>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

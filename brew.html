@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Brewing guide | Najr">دليل التحضير | نَجْر</title>
+<meta name="description" content="طريقة تحضير القهوة السعودية والترشيح والإسبريسو مع حاسبة مقادير ومؤقّت.">
+<meta name="theme-color" content="#1b0b07">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="module" src="brew.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#content" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<main id="content">
+<header class="banner">
+  <img src="img/pour.webp" width="895" height="1120" alt="" style="object-position: 50% 52%">
+  <h1 data-en="Take your time">على مهلك</h1>
+  <p data-en="Amounts, steps and a timer for each method: dallah, filter and espresso.">مقادير وخطوات ومؤقّت لكل طريقة: الدلّة والترشيح والإسبريسو.</p>
+</header>
+<section class="sheet">
+  <div class="wrap">
+    <div class="chips" id="methods" role="group" aria-label="طريقة التحضير" data-en-label="Brew method"></div>
+    <div class="brew">
+      <div>
+        <div class="calc">
+          <h2 id="m-name"></h2>
+          <label for="amount" id="m-label"></label>
+          <input type="range" id="amount">
+          <div class="result" id="m-result" aria-live="polite"></div>
+          <p class="note" id="m-grind"></p>
+        </div>
+        <ol class="method" id="m-steps"></ol>
+      </div>
+      <div class="card timer">
+        <h2 id="t-title"></h2>
+        <div class="dial-time">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54"/><circle class="run" id="t-run" cx="60" cy="60" r="54" pathLength="100"/></svg>
+          <output id="t-left" role="timer"></output>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" id="t-start"></button>
+          <button type="button" class="btn ghost" id="t-reset" data-en="Reset">من جديد</button>
+        </div>
+        <p data-en="The mortar rings when time is up.">يرنّ النجر عند انتهاء الوقت.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>
